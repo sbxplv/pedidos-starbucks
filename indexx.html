@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Pedido Segunda Venta – Starbucks ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Quicksand', sans-serif; background-color: #f5f5dc; background-image: radial-gradient(#d4e1d1 1px, transparent 1px); background-size: 20px 20px; }
+        .card-starbucks { background-color: #ffffff; border: 2px solid #d4e1d1; }
+        .btn-starbucks { background-color: #6d8c6a; transition: all 0.3s ease; }
+        .btn-starbucks:hover { background-color: #4f6b4d; transform: translateY(-2px); }
+        .input-focus:focus { border-color: #6d8c6a; ring-color: #6d8c6a; }
+        .whatsapp-btn { background-color: #25D366; }
+    </style>
+</head>
+<body class="min-h-screen py-10 px-4">
+
+    <div class="max-w-md mx-auto card-starbucks rounded-3xl shadow-xl overflow-hidden">
+        <div class="bg-[#d4e1d1] p-8 text-center">
+            <h1 class="text-2xl font-bold text-[#2d3a2b] mb-2">✨ Pedido Segunda Venta – Starbucks ✨</h1>
+            <p class="text-[#4f6b4d] font-medium">Haz tu pedido aquí 💚</p>
+        </div>
+
+        <form id="orderForm" action="https://formsubmit.co/sbxplvsegundasventas@gmail.com" method="POST" class="p-8 space-y-6">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="☕ ¡Nuevo Pedido de Starbucks!">
+            
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-1">1. Nombre para el vaso *</label>
+                <input type="text" name="user_name" required placeholder="Tu nombre..." class="w-full p-3 rounded-xl border border-gray-200 input-focus outline-none">
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-1">2. Bebida *</label>
+                <input type="text" name="drink" required placeholder="Ej: Caramel Macchiato" class="w-full p-3 rounded-xl border border-gray-200 input-focus outline-none">
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">3. Tamaño *</label>
+                <div class="grid grid-cols-2 gap-3">
+                    <label class="text-center"><input type="radio" name="size" value="Corto" required class="hidden peer"><div class="p-2 border rounded-lg cursor-pointer peer-checked:bg-[#d4e1d1] peer-checked:border-[#6d8c6a] text-sm font-medium">Corto</div></label>
+                    <label class="text-center"><input type="radio" name="size" value="Alto" class="hidden peer"><div class="p-2 border rounded-lg cursor-pointer peer-checked:bg-[#d4e1d1] peer-checked:border-[#6d8c6a] text-sm font-medium">Alto</div></label>
+                    <label class="text-center"><input type="radio" name="size" value="Grande" class="hidden peer"><div class="p-2 border rounded-lg cursor-pointer peer-checked:bg-[#d4e1d1] peer-checked:border-[#6d8c6a] text-sm font-medium">Grande</div></label>
+                    <label class="text-center"><input type="radio" name="size" value="Venti" class="hidden peer"><div class="p-2 border rounded-lg cursor-pointer peer-checked:bg-[#d4e1d1] peer-checked:border-[#6d8c6a] text-sm font-medium">Venti</div></label>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">4. Temperatura *</label>
+                <div class="grid grid-cols-2 gap-2 text-sm">
+                    <label><input type="radio" name="temp" value="Caliente" required class="mr-1"> Caliente</label>
+                    <label><input type="radio" name="temp" value="Fría" class="mr-1"> Fría</label>
+                    <label><input type="radio" name="temp" value="Frappé" class="mr-1"> Frappé</label>
+                    <label><input type="radio" name="temp" value="130 Grados" class="mr-1"> 130 Grados</label>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-1">5. Tipo de leche *</label>
+                <select name="milk" required class="w-full p-3 rounded-xl border border-gray-200 input-focus outline-none bg-white">
+                    <option value="">Selecciona...</option>
+                    <option value="Entera">Entera</option><option value="Light">Light</option><option value="Deslactosada">Deslactosada</option><option value="Almendra">Almendra</option><option value="Soya">Soya</option><option value="Coco">Coco</option><option value="Avena">Avena</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">6. Nivel de azúcar *</label>
+                <div class="grid grid-cols-3 gap-2">
+                    <label><input type="radio" name="sugar" value="Normal" required class="mr-1"> Normal</label>
+                    <label><input type="radio" name="sugar" value="Menos" class="mr-1"> Menos</label>
+                    <label><input type="radio" name="sugar" value="Sin" class="mr-1"> Sin</label>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-2">7. ¿Crema batida? *</label>
+                <div class="flex gap-6">
+                    <label><input type="radio" name="whipped" value="Sí" required class="mr-1"> Sí</label>
+                    <label><input type="radio" name="whipped" value="No" class="mr-1"> No</label>
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-semibold text-gray-700 mb-1">8. Método de pago *</label>
+                <select name="payment" id="paymentMethod" required class="w-full p-3 rounded-xl border border-gray-200 input-focus outline-none bg-white">
+                    <option value="">Selecciona...</option>
+                    <option value="Efectivo">Efectivo</option>
+                    <option value="Transferencia">Transferencia</option>
+                </select>
+            </div>
+
+            <div class="pt-4">
+                <button type="submit" id="submitBtn" class="w-full btn-starbucks text-white font-bold py-4 rounded-xl shadow-lg">
+                    Confirmar Pedido ☕
+                </button>
+                <p id="loadingMsg" class="hidden text-center text-sm text-gray-500 mt-2 animate-pulse">Enviando y copiando...</p>
+            </div>
+        </form>
+    </div>
+
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-3xl p-8 max-w-sm w-full text-center space-y-4 shadow-2xl">
+            <div class="text-5xl">✅</div>
+            <h2 class="text-xl font-bold text-gray-800">¡Pedido Copiado!</h2>
+            <p class="text-gray-600 text-sm">
+                Tu pedido se ha copiado al portapapeles.<br><br>
+                <strong>Al entrar al grupo, dale a "Pegar" y envía el mensaje.</strong>
+            </p>
+            <button id="whatsappBtn" class="w-full whatsapp-btn text-white font-bold py-4 rounded-xl flex items-center justify-center shadow-lg active:scale-95 transition-transform">
+                Ir al Grupo y Pegar 📱
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('orderForm');
+        const modal = document.getElementById('successModal');
+        const submitBtn = document.getElementById('submitBtn');
+        const loadingMsg = document.getElementById('loadingMsg');
+
+        // Función Maestra de Copiado para iOS/iPhone
+        function copyToClipboard(text) {
+            if (navigator.clipboard && window.isSecureContext) {
+                return navigator.clipboard.writeText(text);
+            } else {
+                const textArea = document.createElement("textarea");
+                textArea.value = text;
+                textArea.style.position = "fixed";
+                textArea.style.left = "-9999px";
+                textArea.style.top = "0";
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                return new Promise((res, rej) => {
+                    document.execCommand('copy') ? res() : rej();
+                    document.body.removeChild(textArea);
+                });
+            }
+        }
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Copiando pedido...";
+            loadingMsg.classList.remove('hidden');
+
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            const textPedido = `*NUEVO PEDIDO STARBUCKS*\n` +
+                `----------------------------\n` +
+                `*Nombre:* ${data.user_name}\n` +
+                `*Bebida:* ${data.drink}\n` +
+                `*Tamaño:* ${data.size}\n` +
+                `*Temp:* ${data.temp}\n` +
+                `*Leche:* ${data.milk}\n` +
+                `*Azúcar:* ${data.sugar}\n` +
+                `*Crema:* ${data.whipped}\n` +
+                `*Pago:* ${data.payment}`;
+
+            // PASO 1: Copiar inmediatamente (Requisito de iPhone para que funcione)
+            copyToClipboard(textPedido).then(() => {
+                
+                // PASO 2: Enviar el correo en segundo plano
+                fetch(this.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                }).finally(() => {
+                    // PASO 3: Mostrar Modal
+                    loadingMsg.classList.add('hidden');
+                    modal.classList.remove('hidden');
+                    submitBtn.disabled = false;
+                    submitBtn.innerText = "Confirmar Pedido ☕";
+                });
+
+            }).catch(err => {
+                alert("Error al copiar. Por favor copia el texto manualmente.");
+            });
+
+            document.getElementById('whatsappBtn').onclick = () => {
+                window.location.href = "https://chat.whatsapp.com/BgZmWTHrwMGKJQCgtgoKV0";
+            };
+        });
+    </script>
+</body>
+</html>
